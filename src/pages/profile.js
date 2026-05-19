@@ -167,25 +167,14 @@ const ProfilePage = ({ data }) => {
           >
             <StaticImage
               css={css`
-                flex: 0 1 200px;
+                flex: 0 1 175px;
               `}
-              width={200}
-              height={300}
+              width={300}
+              height={450}
               objectFit="cover"
               objectPosition="center"
               src="https://nnyapi.iciclize.net/uploads/20260426_yino_0_fdc2d5a8cd.jpeg"
               alt="Y.Ino profile image 0 2026-04-26"
-            />
-            <StaticImage
-              css={css`
-                flex: 0 1 400px;
-              `}
-              width={400}
-              height={300}
-              objectFit="cover"
-              objectPosition="center"
-              src="https://nnyapi.iciclize.net/uploads/ino_atlier_renard_ae2f87bc53.jpg"
-              alt="Y.Ino profile image 1 2026-05-10"
             />
           </div>
           <ReactMarkdown
