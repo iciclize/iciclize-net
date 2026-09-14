@@ -157,27 +157,38 @@ const ProfilePage = ({ data }) => {
             </div>
           </div>
 
-          <b>写真</b>
-          <div
+          <details
             css={css`
-              display: flex;
-              align-items: flex-start;
-              gap: 0.75rem;
-              padding: 0.5rem 0;
+              margin: 1rem 0 0;
+              & > summary {
+                display: list-item;
+                cursor: pointer;
+                font-weight: bold;
+                padding: 0.4rem 0;
+              }
+              & > div {
+                display: flex;
+                align-items: flex-start;
+                gap: 0.75rem;
+                padding: 0.5rem 0;
+              }
             `}
           >
-            <StaticImage
-              css={css`
-                flex: 0 1 175px;
-              `}
-              width={300}
-              height={450}
-              objectFit="cover"
-              objectPosition="center"
-              src="https://nnyapi.iciclize.net/uploads/20260426_yino_0_fdc2d5a8cd.jpeg"
-              alt="Y.Ino profile image 0 2026-04-26"
-            />
-          </div>
+            <summary>写真を見る</summary>
+            <div>
+              <StaticImage
+                css={css`
+                  flex: 0 1 175px;
+                `}
+                width={300}
+                height={450}
+                objectFit="cover"
+                objectPosition="center"
+                src="https://nnyapi.iciclize.net/uploads/20260426_yino_0_fdc2d5a8cd.jpeg"
+                alt="Y.Ino profile image 0 2026-04-26"
+              />
+            </div>
+          </details>
           <ReactMarkdown
             remarkPlugins={[remarkGfm]}
             rehypePlugins={[rehypeRaw, rehypeSlug /* rehypeSanitize */]}
