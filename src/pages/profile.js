@@ -150,7 +150,7 @@ const ProfilePage = ({ data }) => {
                   `}
                 >
                   Instagram:{" "}
-                  <a href="https://www.instagram.com/iciqle/">@iciqle</a>
+                  <a href="https://www.instagram.com/shimotzma/">@shimotzma</a>
                 </span>
               </div>
             </div>
