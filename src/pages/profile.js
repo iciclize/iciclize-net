@@ -161,10 +161,30 @@ const ProfilePage = ({ data }) => {
             css={css`
               margin: 1rem 0 0;
               & > summary {
-                display: list-item;
+                display: inline-block;
                 cursor: pointer;
                 font-weight: bold;
-                padding: 0.4rem 0;
+                color: hsl(204, 70%, 28%);
+                background: transparent;
+                border: 1px solid hsl(204, 100%, 78%);
+                border-radius: 0.35rem;
+                font-size: 0.9rem;
+                padding: 0.45rem 0.8rem;
+                transition: background-color 0.15s ease, border-color 0.15s ease;
+                &::before {
+                  content: "▶";
+                  display: inline-block;
+                  margin-right: 0.45rem;
+                  font-size: 0.75em;
+                  transition: transform 0.15s ease;
+                }
+                &:hover,
+                &:focus-visible {
+                  border-color: hsl(204, 80%, 60%);
+                }
+              }
+              &[open] > summary::before {
+                transform: rotate(90deg);
               }
               & > div {
                 display: flex;
