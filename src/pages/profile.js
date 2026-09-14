@@ -7,6 +7,7 @@ import { Layout, PostContainer, PostInner } from "../components/layout";
 import { rhythm } from "../utils/typography";
 import Seo from "../components/seo";
 import ReactMarkdown from "react-markdown";
+import remarkGfm from "remark-gfm";
 import { css } from "@emotion/react";
 import mq from "../utils/emotion";
 import rehypeRaw from "rehype-raw";
@@ -178,6 +179,7 @@ const ProfilePage = ({ data }) => {
             />
           </div>
           <ReactMarkdown
+            remarkPlugins={[remarkGfm]}
             rehypePlugins={[rehypeRaw, rehypeSlug /* rehypeSanitize */]}
             css={markdownStyle}
             urlTransform={transformMarkdownUrl}
